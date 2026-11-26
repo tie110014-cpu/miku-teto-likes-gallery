@@ -1,16 +1,16 @@
 {
  "account": "Miku_Monitoring",
- "generated": "2026-11-26 22:48 KST",
+ "generated": "2026-11-26 22:50 KST",
  "counts": {
-  "total": 4052,
-  "with_images": 3752,
-  "images": 4539,
+  "total": 4057,
+  "with_images": 3757,
+  "images": 4544,
   "video": 179,
   "text": 40,
   "unavailable": 80,
   "error": 1,
   "miku": 1943,
-  "teto": 506
+  "teto": 511
  },
  "posts": [
   {
@@ -123388,6 +123388,174 @@
    ],
    "status": "ok",
    "avatar": "https://pbs.twimg.com/profile_images/2081553006030360576/giqCBNdS_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1990897432599613786",
+   "handle": "branchpuzzle",
+   "order": 4052,
+   "url": "https://x.com/branchpuzzle/status/1990897432599613786",
+   "liked_at": null,
+   "desc": "#重音テト",
+   "likes": null,
+   "name": "branchpuzzle",
+   "text": "#重音テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/G6EWp8yW8AM1Rid",
+     "fmt": "jpg",
+     "w": 2739,
+     "h": 2033
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2025-11-18T21:38:31.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1951436805502541826/MbYoo9ov_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1931454634700190007",
+   "handle": "holywit4",
+   "order": 4053,
+   "url": "https://x.com/holywit4/status/1931454634700190007",
+   "liked_at": null,
+   "desc": "NinTeto is real now‼️💢#VOCALOID #重音テト #KasaneTeto #Teto #NintendoSwitch",
+   "likes": null,
+   "name": "holywit4",
+   "text": "NinTeto is real now‼️💢#VOCALOID #重音テト #KasaneTeto #Teto #NintendoSwitch",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/Gs3nv-PXIAAt88F",
+     "fmt": "jpg",
+     "w": 2048,
+     "h": 1430
+    }
+   ],
+   "hashtags": [
+    "VOCALOID",
+    "重音テト",
+    "KasaneTeto",
+    "Teto",
+    "NintendoSwitch"
+   ],
+   "created_at": "2025-06-07T20:54:04.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2073031792475394048/RcpXE5DO_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1873693804580225368",
+   "handle": "natunashi0604",
+   "order": 4054,
+   "url": "https://x.com/natunashi0604/status/1873693804580225368",
+   "liked_at": null,
+   "desc": "#足立レイ #重音テト 重音テト(テトペッテンソン)さん",
+   "likes": null,
+   "name": "夏梨。🍏/natunashi",
+   "text": "#足立レイ #重音テト 重音テト(テトペッテンソン)さん",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GgCyf8DbcAAuy03",
+     "fmt": "jpg",
+     "w": 1800,
+     "h": 2208
+    }
+   ],
+   "hashtags": [
+    "足立レイ",
+    "重音テト"
+   ],
+   "created_at": "2024-12-30T11:33:09.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1832315649349021696/xVxNkEYe_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1869716490917970215",
+   "handle": "ctd_114",
+   "order": 4055,
+   "url": "https://x.com/ctd_114/status/1869716490917970215",
+   "liked_at": null,
+   "desc": "ムニ… #重音テト",
+   "likes": null,
+   "name": "しべりあ",
+   "text": "ムニ… #重音テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GfKLYl6agAA1H6q",
+     "fmt": "jpg",
+     "w": 998,
+     "h": 1300
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2024-12-19T12:08:43.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1802943999638224896/Qup2YKhH_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2079491262470635631",
+   "handle": "Froggypocky",
+   "order": 4056,
+   "url": "https://x.com/Froggypocky/status/2079491262470635631",
+   "liked_at": null,
+   "desc": "¡Fan-Art de Kasane Teto Argentina terminado! 🇦🇷🫂🙌",
+   "likes": null,
+   "name": "Froggypocky 🇦🇷☀️",
+   "text": "¡Fan-Art de Kasane Teto Argentina terminado! 🇦🇷🫂🙌",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HNvWRyNX0AAOY2l",
+     "fmt": "jpg",
+     "w": 1106,
+     "h": 1466
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-07-21T08:58:46.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2053353395411382272/ll74XygQ_bigger.png",
    "sensitive": false,
    "tags": [
     "teto"
