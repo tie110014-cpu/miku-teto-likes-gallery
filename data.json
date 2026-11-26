@@ -1,16 +1,16 @@
 {
  "account": "Miku_Monitoring",
- "generated": "2026-11-26 22:35 KST",
+ "generated": "2026-11-26 22:48 KST",
  "counts": {
-  "total": 4031,
-  "with_images": 3731,
-  "images": 4505,
+  "total": 4052,
+  "with_images": 3752,
+  "images": 4539,
   "video": 179,
   "text": 40,
   "unavailable": 80,
   "error": 1,
-  "miku": 1933,
-  "teto": 494
+  "miku": 1943,
+  "teto": 506
  },
  "posts": [
   {
@@ -122488,9 +122488,10 @@
   {
    "id": "1862643093654446121",
    "handle": "takawoyu",
+   "order": 4027,
    "url": "https://x.com/takawoyu/status/1862643093654446121",
-   "liked_at": "2026-11-26T13-35-00-000Z",
-   "desc": "미쿠 두 명 낙서풍",
+   "liked_at": null,
+   "desc": "#初音ミク #HatsuneMiku",
    "likes": 14586,
    "name": "takawoyu",
    "text": "#初音ミク #HatsuneMiku",
@@ -122516,15 +122517,15 @@
    "tags": [
     "miku"
    ],
-   "kind": "image",
-   "order": 4027
+   "kind": "image"
   },
   {
    "id": "1663905525820448769",
    "handle": "UNNrr_",
+   "order": 4028,
    "url": "https://x.com/UNNrr_/status/1663905525820448769",
-   "liked_at": "2026-11-26T13-35-00-000Z",
-   "desc": "큰 리본 미쿠와 마스코트",
+   "liked_at": null,
+   "desc": "🎀 #初音ミク #HatsuneMiku",
    "likes": 25317,
    "name": "🎀 Peachuu 🎀",
    "text": "🎀 #初音ミク #HatsuneMiku",
@@ -122550,15 +122551,15 @@
    "tags": [
     "miku"
    ],
-   "kind": "image",
-   "order": 4028
+   "kind": "image"
   },
   {
    "id": "1796832970441163068",
    "handle": "PiPinavigation",
+   "order": 4029,
    "url": "https://x.com/PiPinavigation/status/1796832970441163068",
-   "liked_at": "2026-11-26T13-35-00-000Z",
-   "desc": "사과 든 교복 미쿠",
+   "liked_at": null,
+   "desc": "林檎 #初音ミク",
    "likes": 13411,
    "name": "PiPi",
    "text": "林檎 #初音ミク",
@@ -122583,15 +122584,15 @@
    "tags": [
     "miku"
    ],
-   "kind": "image",
-   "order": 4029
+   "kind": "image"
   },
   {
    "id": "1796815164647604512",
    "handle": "wasemkn",
+   "order": 4030,
    "url": "https://x.com/wasemkn/status/1796815164647604512",
-   "liked_at": "2026-11-26T13-35-00-000Z",
-   "desc": "파란 미쿠와 벚꽃 미쿠 한 쌍 일러스트",
+   "liked_at": null,
+   "desc": "サイドテール🩵🩷 #初音ミク",
    "likes": 17416,
    "name": "わせ🍊",
    "text": "サイドテール🩵🩷 #初音ミク",
@@ -122623,8 +122624,775 @@
    "tags": [
     "miku"
    ],
-   "kind": "image",
-   "order": 4030
+   "kind": "image"
+  },
+  {
+   "id": "1979144704571666715",
+   "handle": "benkeinazuna",
+   "order": 4031,
+   "url": "https://x.com/benkeinazuna/status/1979144704571666715",
+   "liked_at": null,
+   "desc": "テトさんにあのポーズ頼んでみた #重音テト",
+   "likes": 109474,
+   "name": "このたび",
+   "text": "テトさんにあのポーズ頼んでみた #重音テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/G3dVnYFW4AI2B7I",
+     "fmt": "jpg",
+     "w": 1157,
+     "h": 2048
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2025-10-17T11:17:22.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2107750784268144640/4lDftgme_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124587651932340531",
+   "handle": "Bach_1000RT",
+   "order": 4032,
+   "url": "https://x.com/Bach_1000RT/status/2124587651932340531",
+   "liked_at": null,
+   "desc": "#重音テト",
+   "likes": 14741,
+   "name": "旋律",
+   "text": "#重音テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXwNNR5aMAAvOgz",
+     "fmt": "jpg",
+     "w": 2200,
+     "h": 2933
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2026-11-22T19:35:43.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2086443685974278144/PEVTErbI_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1879489220898898098",
+   "handle": "mp777B",
+   "order": 4033,
+   "url": "https://x.com/mp777B/status/1879489220898898098",
+   "liked_at": null,
+   "desc": "宇宙テト",
+   "likes": 30920,
+   "name": "クマのみ",
+   "text": "宇宙テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GhVJbINbEAEZ4eR",
+     "fmt": "jpg",
+     "w": 2881,
+     "h": 4096
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2025-01-15T11:22:04.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1834448562194972674/dgRSFqmE_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2017239082192322725",
+   "handle": "champon_teto",
+   "order": 4034,
+   "url": "https://x.com/champon_teto/status/2017239082192322725",
+   "liked_at": null,
+   "desc": "表現の大事さってやつさ、テトさん",
+   "likes": 79305,
+   "name": "抹茶ドリル",
+   "text": "表現の大事さってやつさ、テトさん",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/G_6sQLpbgAA8Nt0",
+     "fmt": "jpg",
+     "w": 1523,
+     "h": 2048
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-01-30T14:10:50.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1920776668383506432/37PiCqPO_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2123082449831748063",
+   "handle": "sx4cide",
+   "order": 4035,
+   "url": "https://x.com/sx4cide/status/2123082449831748063",
+   "liked_at": null,
+   "desc": "Kasane Teto #重音テト",
+   "likes": 13002,
+   "name": "꒰ . 🪽 。Riri ◟ `` ˖",
+   "text": "Kasane Teto #重音テト",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXa0PE9XwAEMf1V",
+     "fmt": "jpg",
+     "w": 1441,
+     "h": 2048
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2026-11-18T15:54:35.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2120255746902233088/DaJ0ve-G_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1853415610572816546",
+   "handle": "cactuskhee",
+   "order": 4036,
+   "url": "https://x.com/cactuskhee/status/1853415610572816546",
+   "liked_at": null,
+   "desc": "i love u kasane teto 🥖❤️",
+   "likes": 16438,
+   "name": "khee chuu 🧀🐭 komaeda is my wife",
+   "text": "i love u kasane teto 🥖❤️",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GbilVj4aQAAt3n9",
+     "fmt": "jpg",
+     "w": 2562,
+     "h": 3290
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2024-11-04T12:34:51.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1822247071971176449/T6XNxgF4_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2117907562486239398",
+   "handle": "SQNG",
+   "order": 4037,
+   "url": "https://x.com/SQNG/status/2117907562486239398",
+   "liked_at": null,
+   "desc": "the democrats have turned kasane teto blue",
+   "likes": 10678,
+   "name": "୧ ‧₊˚ abigail ⋅ᰔᩚ",
+   "text": "the democrats have turned kasane teto blue",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HWRRs2_WcAAFUE-",
+     "fmt": "jpg",
+     "w": 718,
+     "h": 1000
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-04T09:11:26.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2117751109024411648/GLpD48tf_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2121101447437926429",
+   "handle": "KSidow64327",
+   "order": 4038,
+   "url": "https://x.com/KSidow64327/status/2121101447437926429",
+   "liked_at": null,
+   "desc": "#初音ミク 金鱼",
+   "likes": 18714,
+   "name": "V_F",
+   "text": "#初音ミク 金鱼",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HW-qSPUbIAEpLbA",
+     "fmt": "jpg",
+     "w": 4096,
+     "h": 1974
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2026-11-13T04:42:47.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2109129694591524864/FBPpXioI_bigger.png",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2122283032577286495",
+   "handle": "8rano",
+   "order": 4039,
+   "url": "https://x.com/8rano/status/2122283032577286495",
+   "liked_at": null,
+   "desc": "Hatsune Miku Flight. #初音ミク #VOCALOID",
+   "likes": 62998,
+   "name": "原野香久山(Harano Kaguyama)",
+   "text": "Hatsune Miku Flight. #初音ミク #VOCALOID",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXPdJ4SbcAAt3b1",
+     "fmt": "jpg",
+     "w": 2144,
+     "h": 3015
+    }
+   ],
+   "hashtags": [
+    "初音ミク",
+    "VOCALOID"
+   ],
+   "created_at": "2026-11-16T10:57:59.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1442102050121080837/QuNfobq6_bigger.png",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2122849770246930737",
+   "handle": "Arioto_h",
+   "order": 4040,
+   "url": "https://x.com/Arioto_h/status/2122849770246930737",
+   "liked_at": null,
+   "desc": "Obviamente no podía dejar a Teto sin su contraparte Hatsune Miku llegando con toda la actitud",
+   "likes": 14169,
+   "name": "Ariotoh / Commissions open",
+   "text": "Obviamente no podía dejar a Teto sin su contraparte Hatsune Miku llegando con toda la actitud",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXWQKxHXAAE0sOb",
+     "fmt": "jpg",
+     "w": 2896,
+     "h": 4096
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-18T00:30:00.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2121155005658939392/-TrdVBgo_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku",
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124311926427840513",
+   "handle": "6ZTlmIZN8gmCThP",
+   "order": 4041,
+   "url": "https://x.com/6ZTlmIZN8gmCThP/status/2124311926427840513",
+   "liked_at": null,
+   "desc": "#3連休はフォロワーさんが増えるらしい #初音ミク #loopingtherooms 【再掲】 初音ミクがオフにBackroomsへ足を踏み入れるまでの 【ループ・ザ・ルーム】の序章 ①仕事帰り ②着替え ③休日 ④noclip",
+   "likes": 14000,
+   "name": "金田さん",
+   "text": "#3連休はフォロワーさんが増えるらしい #初音ミク #loopingtherooms 【再掲】 初音ミクがオフにBackroomsへ足を踏み入れるまでの 【ループ・ザ・ルーム】の序章 ①仕事帰り ②着替え ③休日 ④noclip",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXsPZBJa4AA5AKH",
+     "fmt": "jpg",
+     "w": 3117,
+     "h": 4096
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsPcwxbUAAvZbX",
+     "fmt": "jpg",
+     "w": 4096,
+     "h": 3413
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsPvhbbYAAqanR",
+     "fmt": "jpg",
+     "w": 3072,
+     "h": 4096
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsPybbaYAAlKBC",
+     "fmt": "jpg",
+     "w": 3511,
+     "h": 4096
+    }
+   ],
+   "hashtags": [
+    "3連休はフォロワーさんが増えるらしい",
+    "初音ミク",
+    "loopingtherooms"
+   ],
+   "created_at": "2026-11-22T01:20:05.000Z",
+   "media_types": [
+    "photo",
+    "photo",
+    "photo",
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2028828018182152192/ppbXn9WW_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2123702890351006024",
+   "handle": "tqpe0604",
+   "order": 4042,
+   "url": "https://x.com/tqpe0604/status/2123702890351006024",
+   "liked_at": null,
+   "desc": "再掲 マスターのことが好きすぎる初音ミク",
+   "likes": 19077,
+   "name": "tqpe📼",
+   "text": "再掲 マスターのことが好きすぎる初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXjfm2jbcAAnHj4",
+     "fmt": "jpg",
+     "w": 848,
+     "h": 1199
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXjfm2ma8AAPKU8",
+     "fmt": "jpg",
+     "w": 848,
+     "h": 1199
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-20T09:00:00.000Z",
+   "media_types": [
+    "photo",
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2125523414995947520/naPeaX3W_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124327419217870893",
+   "handle": "to_rishima",
+   "order": 4043,
+   "url": "https://x.com/to_rishima/status/2124327419217870893",
+   "liked_at": null,
+   "desc": "初音ミク",
+   "likes": 10380,
+   "name": "Pensil.",
+   "text": "初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXsf7a5aAAE-voB",
+     "fmt": "jpg",
+     "w": 2048,
+     "h": 2048
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsf7SWbgAE8eXA",
+     "fmt": "jpg",
+     "w": 2080,
+     "h": 1651
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsft3QbQAAU_Mh",
+     "fmt": "jpg",
+     "w": 1554,
+     "h": 1554
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfzPaagAAF1i6",
+     "fmt": "jpg",
+     "w": 3520,
+     "h": 3520
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfysNbIAABvk_",
+     "fmt": "jpg",
+     "w": 2024,
+     "h": 2024
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfzQJbEAA2ARS",
+     "fmt": "jpg",
+     "w": 2916,
+     "h": 4091
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfyrOaIAA2ow1",
+     "fmt": "jpg",
+     "w": 1400,
+     "h": 1400
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfyn_b0AAVH1P",
+     "fmt": "jpg",
+     "w": 997,
+     "h": 997
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXsfyyBbUAA4jg9",
+     "fmt": "jpg",
+     "w": 1926,
+     "h": 1926
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-22T02:21:39.000Z",
+   "media_types": [
+    "photo",
+    "photo",
+    "photo",
+    "photo",
+    "photo",
+    "photo",
+    "photo",
+    "photo",
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2096092619894095872/auygUzLt_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124486841240109537",
+   "handle": "mizu1246773",
+   "order": 4044,
+   "url": "https://x.com/mizu1246773/status/2124486841240109537",
+   "liked_at": null,
+   "desc": "蛇口 #初音ミク",
+   "likes": 14293,
+   "name": "mizu",
+   "text": "蛇口 #初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXuxhbcbQAAzt3U",
+     "fmt": "jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2026-11-22T12:55:08.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2122207011853291520/AMpZ56pQ_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124489434943164881",
+   "handle": "iE8tD9sQmr45617",
+   "order": 4045,
+   "url": "https://x.com/iE8tD9sQmr45617/status/2124489434943164881",
+   "liked_at": null,
+   "desc": "ribbon #初音ミク",
+   "likes": 40051,
+   "name": "こーじ",
+   "text": "ribbon #初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXuz4Wga0AAdapF",
+     "fmt": "jpg",
+     "w": 1808,
+     "h": 850
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2026-11-22T13:05:27.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2107084771692318720/zzQqLH6G_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124555776580796778",
+   "handle": "kuroge3814",
+   "order": 4046,
+   "url": "https://x.com/kuroge3814/status/2124555776580796778",
+   "liked_at": null,
+   "desc": "ミクちゃん #初音ミク",
+   "likes": 13444,
+   "name": "黒ゲ/クロゲ",
+   "text": "ミクちゃん #初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXvwHSFbIAAL5gh",
+     "fmt": "jpg",
+     "w": 1840,
+     "h": 1170
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2026-11-22T17:29:04.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2116034852101447680/pPCQHnyB_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2125051593179775437",
+   "handle": "KSidow64327",
+   "order": 4047,
+   "url": "https://x.com/KSidow64327/status/2125051593179775437",
+   "liked_at": null,
+   "desc": "#初音ミク Racing.",
+   "likes": 20658,
+   "name": "V_F",
+   "text": "#初音ミク Racing.",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HX2zGIUbwAA2JZy",
+     "fmt": "jpg",
+     "w": 2695,
+     "h": 3572
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2026-11-24T02:19:16.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2109129694591524864/FBPpXioI_bigger.png",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2123698996703343035",
+   "handle": "TK_GizamiEX",
+   "order": 4048,
+   "url": "https://x.com/TK_GizamiEX/status/2123698996703343035",
+   "liked_at": null,
+   "desc": "重音テトさん",
+   "likes": 16032,
+   "name": "闇のたか2(Takatsu)",
+   "text": "重音テトさん",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXjk9wlakAA6nqh",
+     "fmt": "jpg",
+     "w": 1360,
+     "h": 1920
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-20T08:44:31.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2097150828524281856/SzybJzu2_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "1833157367158198382",
+   "handle": "NowatAdonNo",
+   "order": 4049,
+   "url": "https://x.com/NowatAdonNo/status/1833157367158198382",
+   "liked_at": null,
+   "desc": "#重音テト 입장바꿔 생각하기",
+   "likes": 12882,
+   "name": "무지의지",
+   "text": "#重音テト 입장바꿔 생각하기",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GXCu6KoasAAbDR2",
+     "fmt": "jpg",
+     "w": 1109,
+     "h": 1102
+    }
+   ],
+   "hashtags": [
+    "重音テト"
+   ],
+   "created_at": "2024-09-09T14:55:49.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1873740354849288192/BqO-MxwP_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124684262876254691",
+   "handle": "moonieuwur",
+   "order": 4050,
+   "url": "https://x.com/moonieuwur/status/2124684262876254691",
+   "liked_at": null,
+   "desc": "Teto is wife material 😭❤️",
+   "likes": 10480,
+   "name": "Moonie | Patreon 💢",
+   "text": "Teto is wife material 😭❤️",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXxlE0hWEAAeqfc",
+     "fmt": "jpg",
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-23T01:59:37.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2081448348813508608/tKRErGw6_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
+  },
+  {
+   "id": "2124194790854021540",
+   "handle": "c0denamedelta",
+   "order": 4051,
+   "url": "https://x.com/c0denamedelta/status/2124194790854021540",
+   "liked_at": null,
+   "desc": "a Teto!",
+   "likes": 18310,
+   "name": "Ria🌻🏳️‍⚧️🥓",
+   "text": "a Teto!",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/HXqn5lqXQAAfxNE",
+     "fmt": "jpg",
+     "w": 1976,
+     "h": 2643
+    },
+    {
+     "base": "https://pbs.twimg.com/media/HXqn5lcWkAADLZQ",
+     "fmt": "jpg",
+     "w": 2594,
+     "h": 4096
+    }
+   ],
+   "hashtags": [],
+   "created_at": "2026-11-21T17:34:38.000Z",
+   "media_types": [
+    "photo",
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2081553006030360576/giqCBNdS_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "teto"
+   ],
+   "kind": "image"
   }
  ],
  "no_image": [
