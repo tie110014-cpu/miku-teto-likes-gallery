@@ -1,15 +1,15 @@
 {
  "account": "Miku_Monitoring",
- "generated": "2026-11-06 10:16 KST",
+ "generated": "2026-11-26 22:35 KST",
  "counts": {
-  "total": 4027,
-  "with_images": 3727,
-  "images": 4500,
+  "total": 4031,
+  "with_images": 3731,
+  "images": 4505,
   "video": 179,
   "text": 40,
   "unavailable": 80,
   "error": 1,
-  "miku": 1929,
+  "miku": 1933,
   "teto": 494
  },
  "posts": [
@@ -122484,6 +122484,147 @@
    "sensitive": false,
    "tags": [],
    "kind": "image"
+  },
+  {
+   "id": "1862643093654446121",
+   "handle": "takawoyu",
+   "url": "https://x.com/takawoyu/status/1862643093654446121",
+   "liked_at": "2026-11-26T13-35-00-000Z",
+   "desc": "미쿠 두 명 낙서풍",
+   "likes": 14586,
+   "name": "takawoyu",
+   "text": "#初音ミク #HatsuneMiku",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GdlwBMeXUAAeSUI",
+     "fmt": "jpg",
+     "w": 2048,
+     "h": 1999
+    }
+   ],
+   "hashtags": [
+    "初音ミク",
+    "HatsuneMiku"
+   ],
+   "created_at": "2024-11-29T23:41:34.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2087512274705825792/2AO3yntw_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image",
+   "order": 4027
+  },
+  {
+   "id": "1663905525820448769",
+   "handle": "UNNrr_",
+   "url": "https://x.com/UNNrr_/status/1663905525820448769",
+   "liked_at": "2026-11-26T13-35-00-000Z",
+   "desc": "큰 리본 미쿠와 마스코트",
+   "likes": 25317,
+   "name": "🎀 Peachuu 🎀",
+   "text": "🎀 #初音ミク #HatsuneMiku",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/FxdhP1rXoAAix_i",
+     "fmt": "jpg",
+     "w": 1940,
+     "h": 2778
+    }
+   ],
+   "hashtags": [
+    "初音ミク",
+    "HatsuneMiku"
+   ],
+   "created_at": "2023-05-31T13:49:25.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1578370268493361152/dQwfm8LG_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image",
+   "order": 4028
+  },
+  {
+   "id": "1796832970441163068",
+   "handle": "PiPinavigation",
+   "url": "https://x.com/PiPinavigation/status/1796832970441163068",
+   "liked_at": "2026-11-26T13-35-00-000Z",
+   "desc": "사과 든 교복 미쿠",
+   "likes": 13411,
+   "name": "PiPi",
+   "text": "林檎 #初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GO-iD8DaIAALk01",
+     "fmt": "jpg",
+     "w": 1760,
+     "h": 2500
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2024-06-01T09:15:38.000Z",
+   "media_types": [
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/1895769290252644352/qxGLuc0Y_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image",
+   "order": 4029
+  },
+  {
+   "id": "1796815164647604512",
+   "handle": "wasemkn",
+   "url": "https://x.com/wasemkn/status/1796815164647604512",
+   "liked_at": "2026-11-26T13-35-00-000Z",
+   "desc": "파란 미쿠와 벚꽃 미쿠 한 쌍 일러스트",
+   "likes": 17416,
+   "name": "わせ🍊",
+   "text": "サイドテール🩵🩷 #初音ミク",
+   "images": [
+    {
+     "base": "https://pbs.twimg.com/media/GO-R3ixbAAAEzMh",
+     "fmt": "jpg",
+     "w": 1624,
+     "h": 2048
+    },
+    {
+     "base": "https://pbs.twimg.com/media/GO-R3ixbYAAbjF0",
+     "fmt": "jpg",
+     "w": 1646,
+     "h": 2048
+    }
+   ],
+   "hashtags": [
+    "初音ミク"
+   ],
+   "created_at": "2024-06-01T08:04:53.000Z",
+   "media_types": [
+    "photo",
+    "photo"
+   ],
+   "status": "ok",
+   "avatar": "https://pbs.twimg.com/profile_images/2112438470409142273/EsTp6eX3_bigger.jpg",
+   "sensitive": false,
+   "tags": [
+    "miku"
+   ],
+   "kind": "image",
+   "order": 4030
   }
  ],
  "no_image": [
